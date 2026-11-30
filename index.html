@@ -20,41 +20,48 @@
     --line-light: rgba(255, 255, 255, 0.15);
   }
 
+  /* STRICT ENFORCEMENT: NO ROUNDED CORNERS ANYWHERE */
   * { margin: 0; padding: 0; box-sizing: border-box; border-radius: 0 !important; }
   html { scroll-behavior: smooth; }
   body { font-family: 'Inter', sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
 
+  /* NAVIGATION */
   nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line-neutral); padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; }
   .nav-brand { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1rem; color: var(--purple); text-transform: uppercase; letter-spacing: 0.15em; }
   .nav-links { display: flex; gap: 32px; list-style: none; }
   .nav-links a { text-decoration: none; color: var(--ink); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.2s ease; }
   .nav-links a:hover { color: var(--purple); }
 
+  /* PARALLAX BACKGROUND UTILITY */
   .section-bg { position: absolute; top: -10%; left: 0; width: 100%; height: 120%; background-size: cover; background-position: center; z-index: 0; will-change: transform; }
   .bg-purple .section-bg { filter: blur(14px) brightness(0.4); }
   .bg-purple .section-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(21,8,36,0.7) 0%, rgba(21,8,36,0.9) 100%); }
   .bg-white .section-bg { filter: blur(10px); }
   .bg-white .section-bg::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,0.98); }
 
-  section { position: relative; padding: 120px 5%; overflow: hidden; z-index: 1; }
+  /* SECTIONS GENERAL */
+  section { position: relative; padding: 100px 5%; overflow: hidden; z-index: 1; }
   .container { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; }
   .section-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3em; margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
   .section-label::before { content: ""; display: block; width: 24px; height: 2px; }
-  .section-title { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 48px; }
+  .section-title { font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 32px; }
 
+  /* THEME: WHITE SECTIONS */
   .bg-white { background-color: var(--white); color: var(--ink); }
   .bg-white .section-label { color: var(--purple); }
   .bg-white .section-label::before { background: var(--purple); }
   .bg-white .section-title { color: var(--purple-dark); }
   .bg-white .text-muted { color: var(--gray); }
 
+  /* THEME: PURPLE SECTIONS */
   .bg-purple { background-color: var(--purple-deep); color: var(--white); }
   .bg-purple .section-label { color: var(--white); opacity: 0.8; }
   .bg-purple .section-label::before { background: var(--white); }
   .bg-purple .section-title { color: var(--white); }
   .bg-purple .text-muted { color: var(--gray-light); }
 
+  /* BUTTONS */
   .btn-group { display: flex; gap: 16px; flex-wrap: wrap; }
   .btn { display: inline-flex; align-items: center; gap: 10px; padding: 18px 36px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; text-decoration: none; border: none; transition: all 0.3s ease; cursor: pointer; }
   .btn-solid { background: var(--purple); color: var(--white); }
@@ -62,6 +69,7 @@
   .btn-outline-dark { background: transparent; color: var(--purple); border: 1px solid var(--line-neutral); }
   .btn-outline-dark:hover { background: var(--purple); color: var(--white); border-color: var(--purple); }
 
+  /* HERO SECTION */
   .hero { min-height: 100vh; display: grid; grid-template-columns: 1.2fr 1fr; padding-top: 80px; align-items: center; background: var(--white); }
   .hero-content { padding-right: 5%; }
   .hero-tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3em; color: var(--purple); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
@@ -73,6 +81,7 @@
   .hero-visual::before { content: ""; position: absolute; bottom: 0; right: 10%; width: 300px; height: 400px; background: var(--purple); z-index: 1; }
   .hero-visual img { width: 100%; max-width: 408px; height: auto; position: relative; z-index: 2; display: block; margin-bottom: -2px; }
 
+  /* ABOUT SECTION */
   .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
   .about-text p { font-size: 1.15rem; color: var(--ink); margin-bottom: 24px; line-height: 1.8; }
   .about-text strong { color: var(--purple); font-weight: 600; }
@@ -80,6 +89,7 @@
   .credentials li { padding: 20px 0; border-bottom: 1px solid var(--line-neutral); font-size: 1rem; font-weight: 500; display: flex; align-items: center; gap: 16px; color: var(--ink); }
   .credentials li i { color: var(--purple); font-size: 1.1rem; width: 24px; text-align: center; }
 
+  /* MANIFESTO SECTION */
   .pillars-list { display: flex; flex-direction: column; }
   .pillar-item { display: grid; grid-template-columns: 80px 1fr; gap: 32px; padding: 40px 0; border-bottom: 1px solid var(--line-light); transition: all 0.3s ease; }
   .pillar-item:last-child { border-bottom: none; }
@@ -88,58 +98,83 @@
   .pillar-content h3 { font-size: 1.5rem; color: var(--white); margin-bottom: 12px; }
   .pillar-content p { font-size: 1.05rem; color: var(--gray-light); max-width: 600px; }
 
-  /* ========== COLLAGE GALLERY ========== */
-  .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-auto-rows: 260px;
-    grid-auto-flow: dense;
-    gap: 16px;
+  /* ========== HORIZONTAL SCROLL GALLERY ========== */
+  .gallery-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 24px;
   }
 
+  /* The sliding indicator */
+  .scroll-indicator {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--purple);
+  }
+  .scroll-indicator i {
+    animation: slideRight 1.5s infinite ease-in-out;
+  }
+  @keyframes slideRight {
+    0%, 100% { transform: translateX(0); opacity: 0.5; }
+    50% { transform: translateX(10px); opacity: 1; }
+  }
+
+  /* The scroll track */
+  .gallery-track {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 20px; /* Space for any scrollbar */
+    scrollbar-width: none; /* Firefox: hide scrollbar */
+  }
+  .gallery-track::-webkit-scrollbar { display: none; /* Chrome/Safari: hide scrollbar */ }
+
+  /* The cards */
   .gallery-card {
+    flex: 0 0 85vw; /* Takes up 85% of mobile screen width */
+    max-width: 420px;
+    height: 480px;
+    scroll-snap-align: center;
     position: relative;
     overflow: hidden;
     border: 1px solid var(--line-neutral);
-    cursor: pointer;
+    background: var(--white);
   }
-
-  /* Collage spans - creates the asymmetric editorial layout */
-  .gallery-card:nth-child(1) { grid-column: span 2; grid-row: span 2; }
-  .gallery-card:nth-child(4) { grid-row: span 2; }
-  .gallery-card:nth-child(7) { grid-column: span 2; }
 
   .gallery-card img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
-    filter: grayscale(30%);
+    filter: grayscale(40%);
     transition: transform 0.6s ease, filter 0.5s ease;
   }
 
   .gallery-card:hover img {
-    transform: scale(1.06);
+    transform: scale(1.05);
     filter: grayscale(0%);
   }
 
-  /* Hover-reveal caption (cleaner for collage than always-visible) */
+  /* Sharp Glassmorphic Overlay (Always visible on mobile for clarity, hover on desktop) */
   .gallery-overlay {
     position: absolute;
     bottom: 0; left: 0; right: 0;
-    padding: 24px;
-    background: rgba(21, 8, 36, 0.92);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-top: 1px solid rgba(255,255,255,0.2);
-    transform: translateY(100%);
-    transition: transform 0.35s ease;
+    padding: 32px 24px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--line-neutral);
   }
-
-  .gallery-card:hover .gallery-overlay {
-    transform: translateY(0);
-  }
-
   .gallery-overlay .tag {
     font-size: 0.65rem;
     font-weight: 700;
@@ -148,19 +183,32 @@
     color: var(--purple);
     margin-bottom: 8px;
   }
-
   .gallery-overlay h3 {
-    font-size: 1.15rem;
-    color: var(--white);
-    margin-bottom: 6px;
+    font-size: 1.2rem;
+    color: var(--purple-dark);
+    margin-bottom: 8px;
   }
-
   .gallery-overlay p {
-    font-size: 0.85rem;
-    color: rgba(255,255,255,0.75);
+    font-size: 0.9rem;
+    color: var(--gray);
     line-height: 1.5;
   }
 
+  /* Fading edge to indicate more content */
+  .gallery-wrapper {
+    position: relative;
+  }
+  .gallery-wrapper::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 20px;
+    width: 60px;
+    background: linear-gradient(to right, transparent, var(--white));
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  /* VALUES SECTION */
   .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line-light); border-bottom: 1px solid var(--line-light); }
   .value-card { padding: 56px 32px; border-right: 1px solid var(--line-light); text-align: center; }
   .value-card:last-child { border-right: none; }
@@ -168,6 +216,7 @@
   .value-card h3 { font-size: 1.3rem; margin-bottom: 12px; color: var(--white); }
   .value-card p { font-size: 1rem; color: var(--gray-light); line-height: 1.6; }
 
+  /* CONTACT SECTION */
   .contact-container { max-width: 700px; margin: 0 auto; text-align: center; }
   .contact-details { margin: 48px 0; display: flex; flex-direction: column; gap: 24px; }
   .contact-row { display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 1.3rem; font-weight: 600; color: var(--purple-dark); }
@@ -177,10 +226,12 @@
   .social-btn { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; background: transparent; border: 1px solid var(--line-neutral); color: var(--purple); text-decoration: none; font-size: 1.1rem; transition: all 0.3s ease; }
   .social-btn:hover { background: var(--purple); color: var(--white); border-color: var(--purple); }
 
+  /* FOOTER */
   footer { background: var(--white); border-top: 1px solid var(--line-neutral); padding: 32px 5%; display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 2; }
   .footer-brand { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 0.85rem; color: var(--purple); text-transform: uppercase; letter-spacing: 0.15em; }
   .footer-copy { font-size: 0.8rem; color: var(--gray); }
 
+  /* MOBILE RESPONSIVE */
   @media (max-width: 900px) {
     nav { padding: 16px 5%; }
     .nav-links { display: none; }
@@ -196,27 +247,15 @@
     .values-grid { grid-template-columns: 1fr; }
     .value-card { border-right: none; border-bottom: 1px solid var(--line-light); }
     .value-card:last-child { border-bottom: none; }
-
-    /* Collage collapses to 2 columns on mobile, spans removed for clean flow */
-    .gallery-grid {
-      grid-template-columns: repeat(2, 1fr);
-      grid-auto-rows: 220px;
-    }
-    .gallery-card:nth-child(1),
-    .gallery-card:nth-child(4),
-    .gallery-card:nth-child(7) {
-      grid-column: span 1;
-      grid-row: span 1;
-    }
-    .gallery-card:nth-child(1) { grid-column: span 2; } /* Keep the hero image wide on mobile */
-
     .section-bg { filter: blur(0px) !important; }
     footer { flex-direction: column; gap: 16px; text-align: center; }
   }
 
-  @media (max-width: 500px) {
-    .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 260px; }
-    .gallery-card:nth-child(1) { grid-column: span 1; }
+  @media (min-width: 901px) {
+    /* On desktop, cards are smaller and overlay appears on hover */
+    .gallery-card { flex: 0 0 340px; height: 450px; }
+    .gallery-overlay { transform: translateY(100%); transition: transform 0.35s ease; }
+    .gallery-card:hover .gallery-overlay { transform: translateY(0); }
   }
 </style>
 </head>
@@ -253,10 +292,8 @@
 <section class="about bg-white" id="about">
   <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80');"></div>
   <div class="container">
-    <div class="section-header">
-      <div class="section-label">About the Candidate</div>
-      <h2 class="section-title">A life of service, not just speeches.</h2>
-    </div>
+    <div class="section-label">About the Candidate</div>
+    <h2 class="section-title">A life of service, not just speeches.</h2>
     <div class="about-grid">
       <div class="about-text">
         <p>Stephen Njoroge is a <strong>paramedic and ambulance operator</strong> who has spent years on the front lines of community health with the Red Cross, E-Plus, and St. John Ambulance.</p>
@@ -278,10 +315,8 @@
 <section class="manifesto bg-purple" id="manifesto">
   <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1600&q=80');"></div>
   <div class="container">
-    <div class="section-header">
-      <div class="section-label">The Manifesto</div>
-      <h2 class="section-title">Four commitments. Measurable. Accountable.</h2>
-    </div>
+    <div class="section-label">The Manifesto</div>
+    <h2 class="section-title">Four commitments. Measurable. Accountable.</h2>
     <div class="pillars-list">
       <div class="pillar-item"><div class="pillar-num">01</div><div class="pillar-content"><h3>Women Empowerment</h3><p>Micro-enterprise support, childcare access, and a ward-level fund for women-led businesses. Guaranteed representation in every committee.</p></div></div>
       <div class="pillar-item"><div class="pillar-num">02</div><div class="pillar-content"><h3>Security & Infrastructure</h3><p>Street lighting in every estate. A prioritized, publicly published road grading schedule. Community policing that partners with residents.</p></div></div>
@@ -291,106 +326,108 @@
   </div>
 </section>
 
-<!-- ========== COLLAGE GALLERY ========== -->
+<!-- HORIZONTAL SCROLL GALLERY -->
 <section class="gallery bg-white" id="gallery">
   <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80');"></div>
   <div class="container">
-    <div class="section-header">
-      <div class="section-label">On the Ground</div>
-      <h2 class="section-title">Initiatives & Encounters.</h2>
+    
+    <div class="gallery-header-row">
+      <div>
+        <div class="section-label">On the Ground</div>
+        <h2 class="section-title" style="margin-bottom: 0;">Initiatives & Encounters.</h2>
+      </div>
+      <!-- Visual cue that it scrolls horizontally -->
+      <div class="scroll-indicator">
+        <span>Swipe to explore</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
     </div>
-    <div class="gallery-grid">
 
-      <!-- 1. LARGE FEATURE (spans 2 cols × 2 rows) -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Community outreach" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Initiative</div>
-          <h3>Community Health Drive</h3>
-          <p>On-the-ground health outreach bringing essential services directly to Ruai residents.</p>
+    <div class="gallery-wrapper">
+      <div class="gallery-track">
+        
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Community Health Drive" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Initiative</div>
+            <h3>Community Health Drive</h3>
+            <p>On-the-ground health outreach bringing essential services directly to Ruai residents.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 2 -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.46_PM_sas4j5.jpg" alt="Youth engagement" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Encounter</div>
-          <h3>Youth Engagement</h3>
-          <p>Listening to the next generation of Ruai leaders.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.46_PM_sas4j5.jpg" alt="Youth Engagement" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Encounter</div>
+            <h3>Youth Engagement</h3>
+            <p>Listening to the next generation of Ruai leaders and understanding their vision.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 3 -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.47_PM_hzmu1d.jpg" alt="Community meeting" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Encounter</div>
-          <h3>Ward Consultations</h3>
-          <p>Door-to-door conversations to understand real needs.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.47_PM_hzmu1d.jpg" alt="Ward Consultations" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Encounter</div>
+            <h3>Ward Consultations</h3>
+            <p>Door-to-door conversations to understand the real, daily needs of our people.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 4. TALL (spans 2 rows) -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027174/WhatsApp_Image_2026-11-24_at_6.39.47_PM_1_rd2lcd.jpg" alt="Field work" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Initiative</div>
-          <h3>Field Assessments</h3>
-          <p>Walking the estates to map infrastructure gaps firsthand.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027174/WhatsApp_Image_2026-11-24_at_6.39.47_PM_1_rd2lcd.jpg" alt="Field Assessments" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Initiative</div>
+            <h3>Field Assessments</h3>
+            <p>Walking the estates to map infrastructure gaps firsthand before making promises.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 5 -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027173/WhatsApp_Image_2026-11-24_at_6.39.49_PM_yleuhb.jpg" alt="Community gathering" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Encounter</div>
-          <h3>Community Gatherings</h3>
-          <p>Building trust through consistent presence.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027173/WhatsApp_Image_2026-11-24_at_6.39.49_PM_yleuhb.jpg" alt="Community Gatherings" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Encounter</div>
+            <h3>Community Gatherings</h3>
+            <p>Building trust through consistent, transparent presence in the community.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 6 -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027172/WhatsApp_Image_2026-11-24_at_6.39.50_PM_ykpfna.jpg" alt="Public engagement" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Initiative</div>
-          <h3>Public Engagement</h3>
-          <p>Open forums where every voice is heard.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027172/WhatsApp_Image_2026-11-24_at_6.39.50_PM_ykpfna.jpg" alt="Public Engagement" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Initiative</div>
+            <h3>Public Engagement</h3>
+            <p>Open forums where every voice is heard, recorded, and acted upon.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 7. WIDE (spans 2 cols) -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_1_zaubtr.jpg" alt="Team on the ground" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Initiative</div>
-          <h3>Team on the Ground</h3>
-          <p>Coordinating volunteers and local leaders for maximum impact.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_1_zaubtr.jpg" alt="Team on the Ground" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Initiative</div>
+            <h3>Team on the Ground</h3>
+            <p>Coordinating volunteers and local leaders for maximum community impact.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 8 -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.52_PM_qgxsam.jpg" alt="Community work" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Encounter</div>
-          <h3>Grassroots Work</h3>
-          <p>Serving where it matters most — at the community level.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.52_PM_qgxsam.jpg" alt="Grassroots Work" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Encounter</div>
+            <h3>Grassroots Work</h3>
+            <p>Serving where it matters most — at the community level, face to face.</p>
+          </div>
         </div>
-      </div>
 
-      <!-- 9 -->
-      <div class="gallery-card">
-        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Ruai community" loading="lazy">
-        <div class="gallery-overlay">
-          <div class="tag">Encounter</div>
-          <h3>Ruai Community</h3>
-          <p>The people behind the mission — our ward, our family.</p>
+        <div class="gallery-card">
+          <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Ruai Community" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="tag">Encounter</div>
+            <h3>Ruai Community</h3>
+            <p>The people behind the mission — our ward, our family, our future.</p>
+          </div>
         </div>
-      </div>
 
+      </div>
     </div>
   </div>
 </section>
@@ -398,10 +435,8 @@
 <section class="values bg-purple" id="values">
   <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80');"></div>
   <div class="container">
-    <div class="section-header">
-      <div class="section-label">Core Values</div>
-      <h2 class="section-title">Non-negotiable standards.</h2>
-    </div>
+    <div class="section-label">Core Values</div>
+    <h2 class="section-title">Non-negotiable standards.</h2>
     <div class="values-grid">
       <div class="value-card"><i class="fa-solid fa-compass"></i><h3>Integrity</h3><p>Decisions made in daylight. No backroom deals.</p></div>
       <div class="value-card"><i class="fa-solid fa-file-shield"></i><h3>Accountability</h3><p>Every shilling accounted for. Every promise tracked.</p></div>
