@@ -3,546 +3,604 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Stephen Njoroge | MCA Ruai Ward</title>
+<meta name="theme-color" content="#150824" />
+<title>Stephen Njoroge — MCA Candidate 2027 | Ruai Ward, Nairobi County</title>
+<meta name="description" content="Stephen Njoroge, MCA Candidate 2027 for Ruai Ward. Paramedic, farmer, and community leader rooted in Ruai. Women's empowerment, youth, security and early-years development for Ruai." />
+<meta name="author" content="Stephen Njoroge Campaign" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Stephen Njoroge — MCA Candidate 2027 | Ruai Ward" />
+<meta property="og:description" content="Paramedic. Farmer. Community leader. A servant-leader rooted in Ruai, ready to work." />
+<meta property="og:image" content="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1795440435/Copy_of_WhatsApp_Image_2026-11-23_at_3.32.09_PM_2_ixm9he-removebg-preview_tdroju.png" />
+<meta property="og:locale" content="en_KE" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Stephen Njoroge — MCA 2027 | Ruai Ward" />
+<meta name="twitter:description" content="Paramedic. Farmer. Community leader. Rooted in Ruai." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
-  :root {
-    --purple: #5B2C8E;
-    --purple-dark: #2D1248;
-    --purple-deep: #150824;
-    --white: #FFFFFF;
-    --ink: #111111;
-    --gray: #666666;
-    --gray-light: #A0A0A0;
-    --line-neutral: #E5E5E5;
-    --line-light: rgba(255, 255, 255, 0.15);
-  }
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; border-radius: 0 !important; }
+:root {
+  --purple: #5B2C8E; --purple-dark: #2D1248; --purple-deep: #150824;
+  --white: #FFFFFF; --ink: #111111; --gray: #666666; --gray-light: #A0A0A0;
+  --gray-pale: #F5F3F7; --line: #E5E5E5; --line-soft: rgba(255,255,255,0.12);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font-family: 'Inter', -apple-system, sans-serif; font-size: 16px; line-height: 1.6; color: var(--ink); background: var(--white); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+ul { list-style: none; }
+h1,h2,h3,h4,h5 { font-family: 'Montserrat', sans-serif; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+::selection { background: var(--purple); color: var(--white); }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
 
-  * { margin: 0; padding: 0; box-sizing: border-box; border-radius: 0 !important; }
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-  h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
+.scroll-progress { position: fixed; top: 0; left: 0; height: 2px; width: 0%; background: var(--purple); z-index: 200; transition: width 0.1s linear; }
 
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line-neutral); padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; }
-  .nav-brand { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1rem; color: var(--purple); text-transform: uppercase; letter-spacing: 0.15em; }
-  .nav-links { display: flex; gap: 32px; list-style: none; }
-  .nav-links a { text-decoration: none; color: var(--ink); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.2s ease; }
-  .nav-links a:hover { color: var(--purple); }
+/* NAV */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 24px 5%; display: flex; justify-content: space-between; align-items: center; transition: background 0.4s var(--ease), padding 0.4s var(--ease), box-shadow 0.4s var(--ease); }
+.nav.scrolled { background: rgba(255,255,255,0.98); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 16px 5%; box-shadow: 0 1px 0 var(--line); }
+.nav.scrolled .nav-wordmark, .nav.scrolled .nav-link { color: var(--ink); }
+.nav.scrolled .nav-cta { color: var(--ink); border-color: var(--ink); }
+.nav.scrolled .nav-cta:hover { background: var(--ink); color: var(--white); }
+.nav.scrolled .menu-toggle span { background: var(--ink); }
+.nav-wordmark { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 0.95rem; letter-spacing: 0.18em; color: var(--white); text-transform: uppercase; transition: color 0.4s var(--ease); }
+.nav-wordmark span { color: var(--purple); }
+.nav-links { display: flex; gap: 36px; align-items: center; }
+.nav-link { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); transition: color 0.3s var(--ease); position: relative; }
+.nav-link::after { content: ""; position: absolute; left: 0; bottom: -6px; width: 0; height: 1px; background: currentColor; transition: width 0.3s var(--ease); }
+.nav-link:hover::after { width: 100%; }
+.nav-cta { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--white); border: 1px solid rgba(255,255,255,0.4); padding: 12px 22px; transition: all 0.3s var(--ease); }
+.nav-cta:hover { background: var(--white); color: var(--purple-deep); border-color: var(--white); }
+.menu-toggle { display: none; width: 32px; height: 24px; position: relative; z-index: 110; }
+.menu-toggle span { position: absolute; left: 0; right: 0; height: 2px; background: var(--white); transition: transform 0.4s var(--ease), opacity 0.3s var(--ease), background 0.4s var(--ease); }
+.menu-toggle span:nth-child(1) { top: 0; } .menu-toggle span:nth-child(2) { top: 50%; transform: translateY(-50%); } .menu-toggle span:nth-child(3) { bottom: 0; }
+.menu-toggle.active span:nth-child(1) { top: 50%; transform: translateY(-50%) rotate(45deg); }
+.menu-toggle.active span:nth-child(2) { opacity: 0; }
+.menu-toggle.active span:nth-child(3) { bottom: 50%; transform: translateY(50%) rotate(-45deg); }
+.mobile-menu { position: fixed; inset: 0; background: var(--purple-deep); z-index: 105; display: flex; flex-direction: column; justify-content: center; padding: 0 8%; opacity: 0; pointer-events: none; transition: opacity 0.5s var(--ease); }
+.mobile-menu.open { opacity: 1; pointer-events: auto; }
+.mobile-menu a { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: clamp(2rem, 8vw, 3.5rem); color: var(--white); padding: 18px 0; border-bottom: 1px solid var(--line-soft); display: block; transform: translateY(30px); opacity: 0; transition: transform 0.6s var(--ease), opacity 0.6s var(--ease), color 0.3s; }
+.mobile-menu.open a { transform: translateY(0); opacity: 1; }
+.mobile-menu.open a:nth-child(1){transition-delay:.1s}.mobile-menu.open a:nth-child(2){transition-delay:.15s}.mobile-menu.open a:nth-child(3){transition-delay:.2s}.mobile-menu.open a:nth-child(4){transition-delay:.25s}.mobile-menu.open a:nth-child(5){transition-delay:.3s}.mobile-menu.open a:nth-child(6){transition-delay:.35s;border-bottom:none;font-size:clamp(1rem,4vw,1.3rem);font-weight:600;color:var(--gray-light);margin-top:24px}
+.mobile-menu a:hover { color: var(--purple); }
 
-  .section-bg { position: absolute; top: -10%; left: 0; width: 100%; height: 120%; background-size: cover; background-position: center; z-index: 0; will-change: transform; }
-  .bg-purple .section-bg { filter: blur(14px) brightness(0.4); }
-  .bg-purple .section-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(21,8,36,0.7) 0%, rgba(21,8,36,0.9) 100%); }
-  .bg-white .section-bg { filter: blur(10px); }
-  .bg-white .section-bg::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,0.98); }
+/* HERO */
+.hero { min-height: 100vh; background: var(--purple-deep); color: var(--white); position: relative; overflow: hidden; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; padding: 120px 5% 80px; }
+.hero::before { content: ""; position: absolute; top: -20%; right: -10%; width: 70%; height: 140%; background: radial-gradient(ellipse at center, rgba(91,44,142,0.35) 0%, transparent 70%); pointer-events: none; }
+.hero::after { content: ""; position: absolute; bottom: 0; left: 0; right: 0; height: 120px; background: linear-gradient(to top, var(--purple-deep), transparent); pointer-events: none; }
+.hero-content { position: relative; z-index: 2; }
+.hero-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.35em; text-transform: uppercase; color: var(--white); opacity: 0.7; margin-bottom: 32px; display: flex; align-items: center; gap: 16px; }
+.hero-label::before { content: ""; width: 40px; height: 1px; background: var(--white); opacity: 0.5; }
+.hero-name { font-size: clamp(3.5rem, 9vw, 8rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.04em; margin-bottom: 32px; }
+.hero-name .first { display: block; }
+.hero-name .last { display: block; position: relative; }
+.hero-name .last::after { content: ""; position: absolute; left: 0; bottom: 8px; width: 100%; height: 14px; background: var(--purple); z-index: -1; opacity: 0.9; }
+.hero-sub { font-size: clamp(1rem, 1.4vw, 1.2rem); color: rgba(255,255,255,0.75); max-width: 480px; margin-bottom: 48px; line-height: 1.6; }
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 18px 32px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; transition: all 0.3s var(--ease); cursor: pointer; border: none; }
+.btn-primary { background: var(--purple); color: var(--white); }
+.btn-primary:hover { background: var(--white); color: var(--purple-deep); }
+.btn-ghost { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.3); }
+.btn-ghost:hover { background: var(--white); color: var(--purple-deep); border-color: var(--white); }
+.hero-visual { position: relative; height: 100%; display: flex; align-items: center; justify-content: center; z-index: 2; }
+.hero-shape { position: absolute; right: 5%; bottom: -5%; width: 85%; height: 90%; background: var(--purple); transform: skewY(-6deg); z-index: 1; }
+.hero-shape::before { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(91,44,142,0.9), rgba(45,18,72,0.95)); }
+.hero-portrait { position: relative; z-index: 2; width: 100%; max-width: 460px; height: auto; filter: drop-shadow(0 30px 60px rgba(0,0,0,0.4)); }
+.hero-scroll { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; flex-direction: column; align-items: center; gap: 12px; color: var(--white); opacity: 0.6; font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 600; }
+.hero-scroll i { animation: scrollBounce 2s infinite ease-in-out; }
+@keyframes scrollBounce { 0%,100% { transform: translateY(0); opacity: 0.6; } 50% { transform: translateY(8px); opacity: 1; } }
 
-  section { position: relative; padding: 100px 5%; overflow: hidden; z-index: 1; }
-  .container { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; }
-  .section-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3em; margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
-  .section-label::before { content: ""; display: block; width: 24px; height: 2px; }
-  .section-title { font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 32px; }
+/* SECTIONS */
+section { position: relative; padding: 120px 5%; overflow: hidden; }
+.container { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; }
+.section-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.35em; text-transform: uppercase; margin-bottom: 20px; display: flex; align-items: center; gap: 14px; }
+.section-label::before { content: ""; width: 32px; height: 1px; background: currentColor; }
+.section-title { font-size: clamp(2.2rem, 5vw, 4rem); margin-bottom: 28px; letter-spacing: -0.03em; }
+.section-lead { font-size: 1.1rem; line-height: 1.7; max-width: 720px; margin-bottom: 56px; }
+.bg-white { background: var(--white); color: var(--ink); }
+.bg-white .section-label { color: var(--purple); } .bg-white .section-title { color: var(--purple-deep); } .bg-white .section-lead { color: var(--gray); }
+.bg-purple { background: var(--purple-deep); color: var(--white); }
+.bg-purple .section-label { color: var(--white); opacity: 0.7; } .bg-purple .section-title { color: var(--white); } .bg-purple .section-lead { color: rgba(255,255,255,0.7); }
+.bg-pale { background: var(--gray-pale); color: var(--ink); }
+.bg-pale .section-label { color: var(--purple); } .bg-pale .section-title { color: var(--purple-deep); } .bg-pale .section-lead { color: var(--gray); }
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; } .reveal-delay-2 { transition-delay: 0.2s; } .reveal-delay-3 { transition-delay: 0.3s; }
 
-  .bg-white { background-color: var(--white); color: var(--ink); }
-  .bg-white .section-label { color: var(--purple); }
-  .bg-white .section-label::before { background: var(--purple); }
-  .bg-white .section-title { color: var(--purple-dark); }
-  .bg-white .text-muted { color: var(--gray); }
+/* ABOUT */
+.about-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 80px; align-items: start; margin-bottom: 80px; }
+.about-image { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--purple-deep); display: flex; align-items: flex-end; justify-content: center; }
+.about-image img { width: auto; height: 100%; max-width: 92%; object-fit: contain; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.45)); transition: transform 0.8s var(--ease); }
+.about-image:hover img { transform: scale(1.03); }
+.about-image::after { content: ""; position: absolute; top: 20px; left: 20px; right: -20px; bottom: -20px; border: 1px solid var(--purple); z-index: -1; }
+.about-text p { font-size: 1.05rem; line-height: 1.8; color: var(--ink); margin-bottom: 22px; }
+.about-text strong { color: var(--purple); font-weight: 600; }
+.pull-quote { margin-top: 40px; padding: 32px 0 32px 32px; border-left: 3px solid var(--purple); font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 1.15rem; line-height: 1.6; color: var(--purple-deep); }
+.pull-quote cite { display: block; margin-top: 16px; font-family: 'Inter', sans-serif; font-style: normal; font-weight: 500; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--purple); }
+.timeline-section { padding-top: 40px; border-top: 1px solid var(--line); }
+.timeline-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--purple); margin-bottom: 40px; }
+.timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+.timeline-item { padding: 32px 32px 32px 0; border-right: 1px solid var(--line); position: relative; }
+.timeline-item:last-child { border-right: none; }
+.timeline-item::before { content: ""; position: absolute; top: 32px; right: -5px; width: 9px; height: 9px; background: var(--purple); border: 2px solid var(--white); box-shadow: 0 0 0 1px var(--purple); }
+.timeline-item:last-child::before { display: none; }
+.t-year { display: block; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.2em; color: var(--purple); text-transform: uppercase; margin-bottom: 10px; }
+.t-role { display: block; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 8px; line-height: 1.3; }
+.t-desc { display: block; font-size: 0.9rem; color: var(--gray); line-height: 1.5; }
 
-  .bg-purple { background-color: var(--purple-deep); color: var(--white); }
-  .bg-purple .section-label { color: var(--white); opacity: 0.8; }
-  .bg-purple .section-label::before { background: var(--white); }
-  .bg-purple .section-title { color: var(--white); }
-  .bg-purple .text-muted { color: var(--gray-light); }
+/* HORIZONTAL SCROLL ENGINE */
+.manifesto-intro strong { color: var(--white); font-weight: 600; }
+.manifesto-controls { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin: 48px 0 32px; }
+.swipe-hint { display: flex; align-items: center; gap: 12px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--white); opacity: 0.7; }
+.swipe-hint i { animation: slideRight 1.8s infinite ease-in-out; }
+@keyframes slideRight { 0%,100% { transform: translateX(0); opacity: 0.4; } 50% { transform: translateX(10px); opacity: 1; } }
+.scroll-nav { display: flex; gap: 10px; }
+.scroll-btn { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line-soft); color: var(--white); font-size: 1rem; transition: all 0.3s var(--ease); position: relative; z-index: 20; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.scroll-btn:active { transform: scale(0.92); }
+.scroll-btn:hover { background: var(--white); color: var(--purple-deep); border-color: var(--white); }
+.pillars-wrap { position: relative; }
+.pillars-wrap::after { content: ""; position: absolute; top: 0; right: -5%; bottom: 30px; width: 80px; background: linear-gradient(to right, transparent, var(--purple-deep)); pointer-events: none; z-index: 5; }
+.h-track { display: flex; gap: 24px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; padding: 8px 4px 30px; scrollbar-width: none; cursor: grab; }
+.h-track::-webkit-scrollbar { display: none; }
+.h-track.dragging { cursor: grabbing; user-select: none; }
+.tap-zones { position: absolute; top: 0; bottom: 30px; left: 0; right: 0; z-index: 15; display: flex; pointer-events: none; }
+.tap-zone { flex: 0 0 70px; pointer-events: auto; cursor: pointer; }
+.tap-zone.right { margin-left: auto; }
+.track-progress { height: 2px; background: var(--line-soft); max-width: 280px; margin-top: 32px; position: relative; }
+.track-progress i { position: absolute; inset: 0 auto 0 0; width: 15%; background: var(--white); transition: width 0.1s linear; }
+.pillar { flex: 0 0 85vw; max-width: 380px; scroll-snap-align: start; background: rgba(255,255,255,0.04); border: 1px solid var(--line-soft); padding: 40px 32px; display: flex; flex-direction: column; position: relative; transition: background 0.4s var(--ease), border-color 0.4s var(--ease), transform 0.4s var(--ease); }
+.pillar:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.25); transform: translateY(-4px); }
+.pillar-num { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 4rem; line-height: 1; color: var(--white); opacity: 0.12; margin-bottom: 20px; letter-spacing: -0.04em; }
+.pillar-icon { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line-soft); color: var(--white); font-size: 1.1rem; margin-bottom: 28px; }
+.pillar h3 { font-size: 1.4rem; color: var(--white); margin-bottom: 14px; letter-spacing: -0.02em; }
+.pillar-lead { font-size: 0.9rem; color: rgba(255,255,255,0.65); font-style: italic; line-height: 1.5; margin-bottom: 28px; }
+.pillar ul { display: flex; flex-direction: column; gap: 14px; margin-top: auto; }
+.pillar li { font-size: 0.9rem; color: rgba(255,255,255,0.8); padding-left: 20px; position: relative; line-height: 1.55; }
+.pillar li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 10px; height: 1px; background: var(--white); opacity: 0.6; }
+.pillar.tall { min-height: 520px; }
+.pillar.accent-top { border-top: 3px solid var(--purple); }
+/* Agenda cluster variant — kicker chip + top accent to signal a new track */
+.pillar .kicker { align-self: flex-start; font-family: 'Montserrat', sans-serif; font-size: 0.6rem; font-weight: 800; letter-spacing: 0.25em; text-transform: uppercase; color: var(--purple-deep); background: var(--white); padding: 6px 12px; margin-bottom: 20px; }
+.pillar.agenda { border-top: 3px solid var(--purple); }
 
-  .btn-group { display: flex; gap: 16px; flex-wrap: wrap; }
-  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 18px 36px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; text-decoration: none; border: none; transition: all 0.3s ease; cursor: pointer; }
-  .btn-solid { background: var(--purple); color: var(--white); }
-  .btn-solid:hover { background: var(--purple-dark); }
-  .btn-outline-dark { background: transparent; color: var(--purple); border: 1px solid var(--line-neutral); }
-  .btn-outline-dark:hover { background: var(--purple); color: var(--white); border-color: var(--purple); }
+/* FLAGSHIP */
+.flagship { background: var(--white); color: var(--ink); position: relative; overflow: hidden; }
+.flagship::before { content: ""; position: absolute; top: 0; right: 0; width: 40%; height: 100%; background: var(--purple-deep); clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%); }
+.flagship-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 2; }
+.flagship-label { display: inline-flex; align-items: center; gap: 10px; font-family: 'Montserrat', sans-serif; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.3em; text-transform: uppercase; color: var(--white); background: var(--purple); padding: 10px 18px; margin-bottom: 32px; }
+.flagship-title { font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--purple-deep); margin-bottom: 24px; letter-spacing: -0.03em; line-height: 1; }
+.flagship-title span { display: block; color: var(--purple); }
+.flagship-lead { font-size: 1.15rem; line-height: 1.7; color: var(--gray); margin-bottom: 40px; max-width: 540px; }
+.flagship-list { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 32px; margin-bottom: 40px; }
+.flagship-list li { font-size: 0.95rem; color: var(--ink); padding-left: 24px; position: relative; line-height: 1.5; }
+.flagship-list li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 12px; height: 2px; background: var(--purple); }
+.flagship-cta { display: inline-flex; align-items: center; gap: 10px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--purple-deep); padding-bottom: 4px; border-bottom: 2px solid var(--purple); transition: gap 0.3s var(--ease); }
+.flagship-cta:hover { gap: 18px; }
+.flagship-visual { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--purple-deep); }
+.flagship-visual img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(30%); transition: transform 0.8s var(--ease), filter 0.6s; }
+.flagship-visual:hover img { transform: scale(1.05); filter: grayscale(0%); }
+.flagship-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(21,8,36,0.5) 100%); }
+.flagship-visual-label { position: absolute; bottom: 32px; left: 32px; color: var(--white); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase; z-index: 2; }
 
-  .hero { min-height: 100vh; display: grid; grid-template-columns: 1.2fr 1fr; padding-top: 80px; align-items: center; background: var(--white); }
-  .hero-content { padding-right: 5%; }
-  .hero-tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3em; color: var(--purple); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
-  .hero-tag::before { content: ""; display: block; width: 40px; height: 2px; background: var(--purple); }
-  .hero h1 { font-size: clamp(3.5rem, 7vw, 6rem); color: var(--purple-dark); margin-bottom: 24px; }
-  .hero h1 span { display: block; color: var(--purple); }
-  .hero-sub { font-size: 1.2rem; color: var(--gray); max-width: 500px; margin-bottom: 48px; font-weight: 400; }
-  .hero-visual { position: relative; display: flex; align-items: flex-end; justify-content: center; height: 100%; }
-  .hero-visual::before { content: ""; position: absolute; bottom: 0; right: 10%; width: 300px; height: 400px; background: var(--purple); z-index: 1; }
-  .hero-visual img { width: 100%; max-width: 408px; height: auto; position: relative; z-index: 2; display: block; margin-bottom: -2px; }
+/* GALLERY */
+.gallery-grid { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 180px; gap: 16px; }
+.g-item { position: relative; overflow: hidden; cursor: pointer; }
+.g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease), filter 0.6s; filter: grayscale(30%); }
+.g-item:hover img { transform: scale(1.06); filter: grayscale(0%); }
+.g-item::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(21,8,36,0.85) 100%); opacity: 0; transition: opacity 0.4s var(--ease); }
+.g-item:hover::after { opacity: 1; }
+.g-caption { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; color: var(--white); z-index: 2; transform: translateY(20px); opacity: 0; transition: transform 0.5s var(--ease), opacity 0.4s var(--ease); }
+.g-item:hover .g-caption { transform: translateY(0); opacity: 1; }
+.g-caption .tag { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--white); opacity: 0.7; margin-bottom: 6px; }
+.g-caption h4 { font-size: 1.1rem; font-weight: 700; line-height: 1.2; margin-bottom: 4px; }
+.g-caption p { font-size: 0.82rem; color: rgba(255,255,255,0.8); line-height: 1.4; }
+.g-large { grid-column: span 7; grid-row: span 2; }
+.g-medium { grid-column: span 5; grid-row: span 2; }
+.g-small { grid-column: span 4; grid-row: span 1; }
+.g-tall { grid-column: span 4; grid-row: span 2; }
+.g-wide { grid-column: span 8; grid-row: span 1; }
 
-  .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; }
-  .about-text p { font-size: 1.1rem; color: var(--ink); margin-bottom: 22px; line-height: 1.8; }
-  .about-text strong { color: var(--purple); font-weight: 600; }
-  .pull-quote { margin-top: 36px; padding: 28px 32px; border-left: 4px solid var(--purple); background: #F7F3FB; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 1rem; color: var(--purple-dark); line-height: 1.7; }
-  .pull-quote span { display: block; margin-top: 12px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--purple); }
+/* VALUES */
+.values-list { display: flex; flex-direction: column; border-top: 1px solid var(--line-soft); }
+.value-row { display: grid; grid-template-columns: 80px 1fr 2fr; gap: 40px; padding: 48px 0; border-bottom: 1px solid var(--line-soft); align-items: start; transition: padding-left 0.4s var(--ease); }
+.value-row:hover { padding-left: 20px; }
+.value-num { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.2rem; color: var(--purple); letter-spacing: 0.1em; }
+.value-name { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: clamp(2rem, 4vw, 3.2rem); color: var(--white); letter-spacing: -0.02em; line-height: 1; }
+.value-desc { font-size: 1.05rem; color: rgba(255,255,255,0.7); line-height: 1.6; max-width: 500px; padding-top: 12px; }
 
-  .timeline { list-style: none; border-left: 2px solid var(--line-neutral); padding-left: 32px; display: flex; flex-direction: column; gap: 28px; }
-  .timeline li { position: relative; }
-  .timeline li::before { content: ""; position: absolute; left: -39px; top: 6px; width: 12px; height: 12px; background: var(--purple); }
-  .timeline li.now::before { background: var(--white); border: 3px solid var(--purple); left: -42px; top: 3px; width: 12px; height: 12px; }
-  .t-year { display: block; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.18em; color: var(--purple); text-transform: uppercase; margin-bottom: 4px; }
-  .t-role { display: block; font-weight: 600; color: var(--ink); font-size: 1rem; }
-  .t-desc { display: block; font-size: 0.88rem; color: var(--gray); }
+/* CONTACT */
+.contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: start; }
+.contact-title { font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--purple-deep); margin-bottom: 24px; letter-spacing: -0.03em; line-height: 1; }
+.contact-title span { color: var(--purple); display: block; }
+.contact-lead { font-size: 1.1rem; color: var(--gray); line-height: 1.7; margin-bottom: 48px; max-width: 500px; }
+.contact-methods { display: flex; flex-direction: column; gap: 24px; margin-bottom: 40px; }
+.contact-method { display: flex; align-items: center; gap: 20px; padding: 24px; border: 1px solid var(--line); transition: all 0.3s var(--ease); }
+a.contact-method:hover { border-color: var(--purple); background: var(--gray-pale); }
+.contact-method i { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: var(--purple-deep); color: var(--white); font-size: 1.1rem; flex-shrink: 0; }
+.cm-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gray); margin-bottom: 4px; }
+.cm-value { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--purple-deep); }
+.social-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.social-link { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); color: var(--purple-deep); font-size: 1rem; transition: all 0.3s var(--ease); }
+.social-link:hover { background: var(--purple-deep); color: var(--white); border-color: var(--purple-deep); }
+.contact-visual { position: relative; aspect-ratio: 4/5; background: var(--purple-deep); overflow: hidden; }
+.contact-visual img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(40%); }
+.contact-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(21,8,36,0.7) 100%); }
+.contact-visual-text { position: absolute; bottom: 40px; left: 40px; right: 40px; color: var(--white); z-index: 2; }
+.cv-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; opacity: 0.7; margin-bottom: 12px; }
+.contact-visual-text h3 { font-size: 1.6rem; font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+.contact-visual-text p { font-size: 0.9rem; opacity: 0.8; line-height: 1.5; }
 
-  /* ========== HORIZONTAL SCROLL ENGINE ========== */
-  .scroll-indicator { display: flex; align-items: center; gap: 12px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: var(--purple); }
-  .bg-purple .scroll-indicator { color: var(--white); opacity: 0.85; }
-  .scroll-indicator i { animation: slideRight 1.5s infinite ease-in-out; }
-  @keyframes slideRight { 0%, 100% { transform: translateX(0); opacity: 0.5; } 50% { transform: translateX(10px); opacity: 1; } }
+/* FOOTER */
+footer { background: var(--purple-deep); color: var(--white); padding: 48px 5% 32px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; max-width: 1280px; margin: 0 auto; padding-bottom: 40px; border-bottom: 1px solid var(--line-soft); }
+.footer-brand { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.3rem; letter-spacing: 0.1em; margin-bottom: 16px; }
+.footer-brand span { color: var(--purple); }
+.footer-about { font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.6; max-width: 360px; }
+.footer-col h5 { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--white); margin-bottom: 20px; opacity: 0.7; }
+.footer-col a { display: block; font-size: 0.9rem; color: rgba(255,255,255,0.7); padding: 8px 0; transition: color 0.3s; }
+.footer-col a:hover { color: var(--white); }
+.footer-bottom { max-width: 1280px; margin: 0 auto; padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: rgba(255,255,255,0.5); flex-wrap: wrap; gap: 16px; }
 
-  .h-track {
-    display: flex;
-    gap: 22px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    overscroll-behavior-x: contain;
-    scroll-snap-type: x proximity;
-    -webkit-overflow-scrolling: touch;
-    padding: 6px 2px 22px;
-    scrollbar-width: none;
-    cursor: grab;
-  }
-  .h-track::-webkit-scrollbar { display: none; }
-  .h-track.dragging { cursor: grabbing; user-select: none; }
-
-  .track-progress { height: 2px; background: var(--line-neutral); max-width: 260px; margin-top: 28px; position: relative; }
-  .bg-purple .track-progress { background: var(--line-light); }
-  .track-progress i { position: absolute; inset: 0 auto 0 0; width: 15%; background: var(--purple); transition: width 0.1s linear; }
-  .bg-purple .track-progress i { background: var(--white); }
-
-  .scroll-nav { display: flex; gap: 10px; flex-shrink: 0; }
-  .scroll-btn {
-    width: 48px; height: 48px;
-    display: flex; align-items: center; justify-content: center;
-    background: transparent;
-    border: 1px solid var(--line-neutral);
-    color: var(--purple);
-    font-size: 1rem;
-    cursor: pointer;
-    transition: all 0.25s ease;
-    position: relative;
-    z-index: 20;
-    -webkit-tap-highlight-color: transparent;
-    touch-action: manipulation;
-  }
-  .scroll-btn:active { transform: scale(0.92); }
-  .scroll-btn:hover { background: var(--purple); color: var(--white); border-color: var(--purple); }
-  .bg-purple .scroll-btn { border-color: var(--line-light); color: var(--white); }
-  .bg-purple .scroll-btn:hover { background: var(--white); color: var(--purple-dark); border-color: var(--white); }
-
-  .tap-zones {
-    position: absolute;
-    top: 0; bottom: 22px; left: 0; right: 0;
-    z-index: 15;
-    display: flex;
-    pointer-events: none;
-  }
-  .tap-zone {
-    flex: 0 0 60px;
-    pointer-events: auto;
-    cursor: pointer;
-    -webkit-tap-highlight-color: rgba(91,44,142,0.08);
-  }
-  .tap-zone.right { margin-left: auto; }
-
-  /* MANIFESTO PILLARS */
-  .manifesto-intro { max-width: 780px; font-size: 1.05rem; color: var(--gray-light); margin-bottom: 12px; line-height: 1.8; }
-  .manifesto-intro strong { color: var(--white); font-weight: 600; }
-  .pillars-head-row { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin: 40px 0 8px; }
-
-  .pillar-card { flex: 0 0 86vw; max-width: 380px; scroll-snap-align: start; background: rgba(255,255,255,0.05); border: 1px solid var(--line-light); padding: 32px 28px; display: flex; flex-direction: column; min-height: 440px; transition: background 0.3s ease, border-color 0.3s ease; }
-  .pillar-card:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.4); }
-  .pillar-head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 22px; }
-  .pillar-index { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 2.4rem; color: var(--white); opacity: 0.18; line-height: 1; }
-  .pillar-icon { width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line-light); color: var(--white); font-size: 1.15rem; }
-  .pillar-card h3 { font-size: 1.3rem; color: var(--white); margin-bottom: 10px; }
-  .pillar-lead { font-size: 0.85rem; color: var(--white); opacity: 0.6; margin-bottom: 22px; font-style: italic; line-height: 1.5; }
-  .pillar-card ul { list-style: none; display: flex; flex-direction: column; gap: 13px; margin-top: auto; }
-  .pillar-card li { font-size: 0.88rem; color: var(--gray-light); padding-left: 22px; position: relative; line-height: 1.55; }
-  .pillar-card li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 12px; height: 2px; background: var(--white); opacity: 0.7; }
-
-  .pillar-card.feature { background: var(--white); border-color: var(--white); }
-  .pillar-card.feature .pillar-index { color: var(--purple-dark); opacity: 0.15; }
-  .pillar-card.feature h3 { color: var(--purple-dark); }
-  .pillar-card.feature .pillar-lead { color: var(--purple); opacity: 1; }
-  .pillar-card.feature li { color: var(--gray); }
-  .pillar-card.feature li::before { background: var(--purple); opacity: 1; }
-  .pillar-card.feature .pillar-icon { border-color: var(--line-neutral); color: var(--purple); background: #F7F3FB; }
-  .flag-badge { align-self: flex-start; font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; color: var(--white); background: var(--purple); padding: 6px 12px; margin-bottom: 18px; }
-
-  .pillars-wrapper { position: relative; }
-  .pillars-wrapper::after { content: ""; position: absolute; top: 0; right: -5%; bottom: 22px; width: 70px; background: linear-gradient(to right, transparent, var(--purple-deep)); pointer-events: none; z-index: 5; }
-
-  /* GALLERY */
-  .gallery-header-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; flex-wrap: wrap; gap: 24px; }
-  .gallery-card { flex: 0 0 85vw; max-width: 400px; height: 460px; scroll-snap-align: start; position: relative; overflow: hidden; border: 1px solid var(--line-neutral); background: var(--white); }
-  .gallery-card img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(40%); transition: transform 0.6s ease, filter 0.5s ease; }
-  .gallery-card:hover img { transform: scale(1.05); filter: grayscale(0%); }
-  .gallery-overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 32px 24px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-top: 1px solid var(--line-neutral); }
-  .gallery-overlay .tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.25em; color: var(--purple); margin-bottom: 8px; }
-  .gallery-overlay h3 { font-size: 1.2rem; color: var(--purple-dark); margin-bottom: 8px; }
-  .gallery-overlay p { font-size: 0.9rem; color: var(--gray); line-height: 1.5; }
-  .gallery-wrapper { position: relative; }
-  .gallery-wrapper::after { content: ""; position: absolute; top: 0; right: 0; bottom: 22px; width: 60px; background: linear-gradient(to right, transparent, var(--white)); pointer-events: none; z-index: 10; }
-
-  .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line-light); border-bottom: 1px solid var(--line-light); }
-  .value-card { padding: 56px 32px; border-right: 1px solid var(--line-light); text-align: center; }
-  .value-card:last-child { border-right: none; }
-  .value-card i { font-size: 2rem; color: var(--white); margin-bottom: 24px; }
-  .value-card h3 { font-size: 1.3rem; margin-bottom: 12px; color: var(--white); }
-  .value-card p { font-size: 1rem; color: var(--gray-light); line-height: 1.6; }
-
-  .contact-container { max-width: 700px; margin: 0 auto; text-align: center; }
-  .contact-details { margin: 48px 0; display: flex; flex-direction: column; gap: 24px; }
-  .contact-row { display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 1.3rem; font-weight: 600; color: var(--purple-dark); }
-  .contact-row i { color: var(--purple); font-size: 1.2rem; }
-  .social-links { display: flex; justify-content: center; gap: 16px; margin-top: 48px; }
-  .social-btn { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; background: transparent; border: 1px solid var(--line-neutral); color: var(--purple); text-decoration: none; font-size: 1.1rem; transition: all 0.3s ease; }
-  .social-btn:hover { background: var(--purple); color: var(--white); border-color: var(--purple); }
-
-  footer { background: var(--white); border-top: 1px solid var(--line-neutral); padding: 32px 5%; display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 2; }
-  .footer-brand { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 0.85rem; color: var(--purple); text-transform: uppercase; letter-spacing: 0.15em; }
-  .footer-copy { font-size: 0.8rem; color: var(--gray); }
-
-  @media (max-width: 900px) {
-    nav { padding: 16px 5%; }
-    .nav-links { display: none; }
-    .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 120px; padding-bottom: 80px; text-align: center; }
-    .hero-content { padding-right: 0; display: flex; flex-direction: column; align-items: center; }
-    .hero-tag { justify-content: center; }
-    .hero-visual { margin-top: 60px; }
-    .hero-visual::before { right: 50%; transform: translateX(50%); width: 200px; height: 260px; }
-    .hero-visual img { max-width: 280px; }
-    .about-grid { grid-template-columns: 1fr; gap: 56px; }
-    .values-grid { grid-template-columns: 1fr; }
-    .value-card { border-right: none; border-bottom: 1px solid var(--line-light); }
-    .value-card:last-child { border-bottom: none; }
-    .section-bg { filter: blur(0px) !important; }
-    footer { flex-direction: column; gap: 16px; text-align: center; }
-    .pillar-card { min-height: 420px; }
-    .pillars-wrapper::after { right: -5%; width: 40px; }
-    .tap-zone { flex: 0 0 80px; }
-  }
-
-  @media (min-width: 901px) {
-    .gallery-card { flex: 0 0 340px; height: 450px; }
-    .gallery-overlay { transform: translateY(100%); transition: transform 0.35s ease; }
-    .gallery-card:hover .gallery-overlay { transform: translateY(0); }
-    .pillar-card { flex: 0 0 340px; }
-    .tap-zones { display: none; }
-  }
+@media (max-width: 960px) {
+  .nav-links, .nav-cta { display: none; }
+  .menu-toggle { display: block; }
+  .hero { grid-template-columns: 1fr; padding: 140px 5% 100px; min-height: auto; }
+  .hero-visual, .hero-scroll { display: none; }
+  .hero-name { font-size: clamp(3rem, 14vw, 5rem); }
+  section { padding: 80px 5%; }
+  .about-grid { grid-template-columns: 1fr; gap: 48px; }
+  .about-image { max-width: 380px; margin: 0 auto; }
+  .timeline { grid-template-columns: 1fr; }
+  .timeline-item { border-right: none; border-bottom: 1px solid var(--line); padding: 24px 0; }
+  .timeline-item::before { display: none; }
+  .pillar { flex: 0 0 88vw; padding: 32px 24px; }
+  .pillar.tall { min-height: auto; }
+  .flagship::before { display: none; }
+  .flagship-grid { grid-template-columns: 1fr; gap: 48px; }
+  .flagship-list { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 200px; }
+  .g-large, .g-medium, .g-small, .g-tall, .g-wide { grid-column: span 1; grid-row: span 1; }
+  .g-large { grid-column: span 2; grid-row: span 2; }
+  .g-caption { opacity: 1; transform: translateY(0); }
+  .g-item::after { opacity: 1; background: linear-gradient(180deg, transparent 30%, rgba(21,8,36,0.7) 100%); }
+  .value-row { grid-template-columns: 1fr; gap: 16px; padding: 32px 0; }
+  .value-name { font-size: 2rem; }
+  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+  .contact-visual { order: -1; max-width: 400px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  .tap-zone { flex: 0 0 60px; }
+}
+@media (max-width: 480px) {
+  .hero { padding: 120px 5% 80px; }
+  .hero-actions { flex-direction: column; width: 100%; }
+  .btn { width: 100%; justify-content: center; }
+  .gallery-grid { grid-auto-rows: 180px; }
+  .contact-method { padding: 18px; }
+}
+@media (min-width: 961px) {
+  .g-caption { opacity: 0; } .g-item::after { opacity: 0; }
+  .pillar { flex: 0 0 360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+  .hero-scroll { display: none; }
+}
 </style>
 </head>
 <body>
 
-<nav>
-  <div class="nav-brand">Njoroge for Ruai</div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<nav class="nav" id="nav" aria-label="Main navigation">
+  <a href="#" class="nav-wordmark">Njoroge<span>.</span></a>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#manifesto">Manifesto</a></li>
-    <li><a href="#gallery">Gallery</a></li>
-    <li><a href="#values">Values</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#manifesto" class="nav-link">Manifesto</a></li>
+    <li><a href="#agenda" class="nav-link">Agenda</a></li>
+    <li><a href="#gallery" class="nav-link">Community</a></li>
+    <li><a href="#values" class="nav-link">Values</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
   </ul>
+  <a href="#contact" class="nav-cta">Get in Touch</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 
-<section class="hero">
-  <div class="container" style="display: contents;">
-    <div class="hero-content">
-      <div class="hero-tag">MCA Candidate 2027 &bull; Ruai Ward</div>
-      <h1>Stephen<span>Njoroge</span></h1>
-      <p class="hero-sub">Paramedic. Farmer. Born and raised in Ruai. A servant-leader who has spent his life on the front lines of this community — ready to work.</p>
-      <div class="btn-group">
-        <a href="#manifesto" class="btn btn-solid"><i class="fa-solid fa-file-lines"></i> Read the Plan</a>
-        <a href="#contact" class="btn btn-outline-dark"><i class="fa-solid fa-phone"></i> Get in Touch</a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1795440435/Copy_of_WhatsApp_Image_2026-11-23_at_3.32.09_PM_2_ixm9he-removebg-preview_tdroju.png" alt="Stephen Njoroge" width="408" height="612" loading="eager">
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#about" data-close>About</a>
+  <a href="#manifesto" data-close>Manifesto</a>
+  <a href="#agenda" data-close>Full Agenda</a>
+  <a href="#gallery" data-close>Community</a>
+  <a href="#values" data-close>Values</a>
+  <a href="#contact" data-close>Contact</a>
+  <a href="tel:0747102847" data-close><i class="fa-solid fa-phone"></i>&nbsp; 0747 102 847</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-label reveal">MCA Candidate 2027 · Ruai Ward, Nairobi County</div>
+    <h1 class="hero-name reveal reveal-delay-1"><span class="first">Stephen</span><span class="last">Njoroge</span></h1>
+    <p class="hero-sub reveal reveal-delay-2">Paramedic. Farmer. Community leader. Born and raised in Ruai — a servant-leader who has spent his life on the front lines of this community, ready to work.</p>
+    <div class="hero-actions reveal reveal-delay-3">
+      <a href="#manifesto" class="btn btn-primary"><i class="fa-solid fa-arrow-right"></i> Explore the Vision</a>
+      <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Get in Touch</a>
     </div>
   </div>
+  <div class="hero-visual reveal reveal-delay-2">
+    <div class="hero-shape"></div>
+    <img class="hero-portrait" src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1795440435/Copy_of_WhatsApp_Image_2026-11-23_at_3.32.09_PM_2_ixm9he-removebg-preview_tdroju.png" alt="Stephen Njoroge, MCA Candidate for Ruai Ward" width="460" height="690" loading="eager">
+  </div>
+  <div class="hero-scroll" aria-hidden="true"><span>Scroll</span><i class="fa-solid fa-chevron-down"></i></div>
 </section>
 
-<section class="about bg-white" id="about">
-  <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80');"></div>
+<section class="bg-white" id="about">
   <div class="container">
-    <div class="section-label">About the Candidate</div>
-    <h2 class="section-title">A life of service, not just speeches.</h2>
+    <div class="section-label reveal">About Stephen</div>
+    <h2 class="section-title reveal">A life of service,<br>not just speeches.</h2>
     <div class="about-grid">
-      <div class="about-text">
+      <div class="about-image reveal">
+        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1795440435/Copy_of_WhatsApp_Image_2026-11-23_at_3.32.09_PM_2_ixm9he-removebg-preview_tdroju.png" alt="Stephen Njoroge, MCA Candidate for Ruai Ward" width="460" height="690" loading="lazy">
+      </div>
+      <div class="about-text reveal reveal-delay-1">
         <p>My name is <strong>Stephen Njoroge Mucuro</strong> — born on 10th March 2000 in Ruai. This is not a campaign visit. This is home.</p>
         <p>I trained as a <strong>paramedic at the Kenya Red Cross Training Institute</strong>, served with E-Plus at Kenya Red Cross, and today work at <strong>St. John Ambulance as an EMT and ambulance operator</strong>. I have held the hand of residents in their worst moments — that is what public service feels like in practice.</p>
         <p>I have also worked the jobs our people work every day: <strong>online taxi driver, livestock farmer</strong> rearing pigs and dairy goats, and crop farmer. I know Ruai's roads, gaps and people because I live them.</p>
-        <div class="pull-quote">
-          "I have a dream to transform the Ruai community through the help of its people — inspired by the story of Joseph, whose challenges in youth prepared him for a greater purpose. Serving the people of Ruai is my greatest assignment."
-          <span>— Stephen Njoroge</span>
-        </div>
+        <blockquote class="pull-quote">"I have a dream to transform the Ruai community through the help of its people — inspired by the story of Joseph, whose challenges in youth prepared him for a greater purpose. Serving the people of Ruai is my greatest assignment."<cite>— Stephen Njoroge</cite></blockquote>
       </div>
-      <ul class="timeline">
-        <li><span class="t-year">2006 – 2014</span><span class="t-role">Ruai Primary School</span><span class="t-desc">Roots planted in the ward I now serve.</span></li>
-        <li><span class="t-year">2015 – 2018</span><span class="t-role">Ruai Boys Secondary School</span><span class="t-desc">Completed secondary education in Ruai.</span></li>
-        <li><span class="t-year">Diploma</span><span class="t-role">Paramedicine — Kenya Red Cross Training Institute</span><span class="t-desc">Graduated as a trained paramedic.</span></li>
-        <li><span class="t-year">Service</span><span class="t-role">E-Plus, Kenya Red Cross</span><span class="t-desc">Emergency response on the front lines.</span></li>
-        <li class="now"><span class="t-year">Current</span><span class="t-role">St. John Ambulance — EMT &amp; Ambulance Operator</span><span class="t-desc">Saving lives, every single day.</span></li>
-        <li><span class="t-year">Enterprise</span><span class="t-role">Livestock Farmer &amp; Entrepreneur</span><span class="t-desc">Pigs, dairy goats, agribusiness — I understand hustle.</span></li>
-      </ul>
+    </div>
+    <div class="timeline-section reveal">
+      <div class="timeline-title">The Journey</div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="t-year">2006 – 2014</span><span class="t-role">Ruai Primary School</span><span class="t-desc">Roots planted in the ward I now serve.</span></div>
+        <div class="timeline-item"><span class="t-year">2015 – 2018</span><span class="t-role">Ruai Boys Secondary School</span><span class="t-desc">Completed secondary education in Ruai.</span></div>
+        <div class="timeline-item"><span class="t-year">Diploma</span><span class="t-role">Paramedicine — Kenya Red Cross Training Institute</span><span class="t-desc">Graduated as a trained paramedic.</span></div>
+        <div class="timeline-item"><span class="t-year">Service</span><span class="t-role">E-Plus, Kenya Red Cross</span><span class="t-desc">Emergency response on the front lines.</span></div>
+        <div class="timeline-item"><span class="t-year">Current</span><span class="t-role">St. John Ambulance — EMT &amp; Ambulance Operator</span><span class="t-desc">Saving lives, every single day.</span></div>
+        <div class="timeline-item"><span class="t-year">Enterprise</span><span class="t-role">Livestock Farmer &amp; Entrepreneur</span><span class="t-desc">Pigs, dairy goats, agribusiness — I understand hustle.</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="manifesto bg-purple" id="manifesto">
-  <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1600&q=80');"></div>
+<!-- MANIFESTO TRACK 1: WOMEN ECONOMIC EMPOWERMENT -->
+<section class="bg-purple" id="manifesto">
   <div class="container">
-    <div class="section-label">The Manifesto</div>
-    <!-- MASTER HEADLINE -->
-    <h2 class="section-title">Women Economic Empowerment.</h2>
-    <p class="manifesto-intro"><strong>Women are the backbone of our families, communities and local economies</strong> — yet they face unemployment, limited access to capital, few business opportunities, and inadequate representation in leadership. My vision is to promote practical, community-based programmes that empower women <strong>economically, socially and politically</strong>. Here are the 6 key areas we are touching:</p>
+    <div class="section-label reveal">The Manifesto · Track One</div>
+    <h2 class="section-title reveal">Women Economic<br>Empowerment.</h2>
+    <p class="section-lead manifesto-intro reveal reveal-delay-1"><strong>Women are the backbone of our families, communities and local economies</strong> — yet they face unemployment, limited access to capital, few business opportunities, and inadequate representation in leadership. My vision is to promote practical, community-based programmes that empower women <strong>economically, socially and politically</strong>. These are the five pillars we are touching — followed by one flagship initiative, then the full ward agenda.</p>
 
-    <div class="pillars-head-row">
-      <div class="scroll-indicator"><span>Swipe through the 6 pillars</span><i class="fa-solid fa-arrow-right"></i></div>
-      <div class="scroll-nav">
-        <button type="button" class="scroll-btn" data-dir="-1" aria-label="Previous pillar"><i class="fa-solid fa-arrow-left"></i></button>
-        <button type="button" class="scroll-btn" data-dir="1" aria-label="Next pillar"><i class="fa-solid fa-arrow-right"></i></button>
-      </div>
-    </div>
-
-    <div class="pillars-wrapper scroll-wrap">
-      <div class="tap-zones">
-        <div class="tap-zone left" data-dir="-1" role="button" aria-label="Previous pillar"></div>
-        <div class="tap-zone right" data-dir="1" role="button" aria-label="Next pillar"></div>
-      </div>
-
-      <div class="h-track">
-
-        <!-- PILLAR 1 -->
-        <article class="pillar-card">
-          <div class="pillar-head"><span class="pillar-index">01</span><span class="pillar-icon"><i class="fa-solid fa-hand-holding-dollar"></i></span></div>
-          <h3>Financial Independence &amp; Chamas</h3>
-          <p class="pillar-lead">Enabling women to become financially independent with sustainable sources of income.</p>
-          <ul>
-            <li>Support the formation &amp; strengthening of women's self-help groups (chamas).</li>
-            <li>Advocate for accessible information on government funding opportunities.</li>
-            <li>Organise financial literacy &amp; entrepreneurship trainings.</li>
-          </ul>
-        </article>
-
-        <!-- PILLAR 2 -->
-        <article class="pillar-card">
-          <div class="pillar-head"><span class="pillar-index">02</span><span class="pillar-icon"><i class="fa-solid fa-store"></i></span></div>
-          <h3>Women-Owned Businesses</h3>
-          <p class="pillar-lead">They lack the exposure and resources needed to expand. We change that.</p>
-          <ul>
-            <li>Organise women entrepreneurs' exhibitions &amp; business fairs.</li>
-            <li>Create platforms where women can market their products and showcase.</li>
-            <li>Advocate for dedicated market space in the ward.</li>
-          </ul>
-        </article>
-
-        <!-- PILLAR 3 -->
-        <article class="pillar-card">
-          <div class="pillar-head"><span class="pillar-index">03</span><span class="pillar-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span></div>
-          <h3>Vocational Skills &amp; Training</h3>
-          <p class="pillar-lead">Equipping women with practical, income-ready skills at community level.</p>
-          <ul>
-            <li>Tailoring &amp; fashion design • Hairdressing &amp; beauty therapy.</li>
-            <li>Baking &amp; catering • Agribusiness &amp; food production.</li>
-            <li>Digital skills &amp; online business.</li>
-            <li>Partnerships with TVETs, NGOs &amp; development organisations.</li>
-          </ul>
-        </article>
-
-        <!-- PILLAR 4 -->
-        <article class="pillar-card">
-          <div class="pillar-head"><span class="pillar-index">04</span><span class="pillar-icon"><i class="fa-solid fa-seedling"></i></span></div>
-          <h3>Young Women &amp; Girls</h3>
-          <p class="pillar-lead">The future of our community depends on the opportunities we create for our young women.</p>
-          <ul>
-            <li>Mentorship programmes through churches, schools &amp; community centres.</li>
-            <li>Career guidance &amp; entrepreneurship forums.</li>
-            <li>Advocating for menstrual health education &amp; access to sanitary products.</li>
-          </ul>
-        </article>
-
-        <!-- PILLAR 5 -->
-        <article class="pillar-card">
-          <div class="pillar-head"><span class="pillar-index">05</span><span class="pillar-icon"><i class="fa-solid fa-heart-pulse"></i></span></div>
-          <h3>Health &amp; Social Welfare</h3>
-          <p class="pillar-lead">Health awareness that reaches every home, not just the clinic.</p>
-          <ul>
-            <li>Community-based health awareness programmes.</li>
-            <li>Maternal health education &amp; mental health awareness.</li>
-            <li>Partnerships that improve access to preventive healthcare services.</li>
-          </ul>
-        </article>
-
-        <!-- PILLAR 6 (FLAGSHIP) -->
-        <article class="pillar-card feature">
-          <span class="flag-badge"><i class="fa-solid fa-star"></i>&nbsp; Flagship Programme</span>
-          <div class="pillar-head"><span class="pillar-index">06</span><span class="pillar-icon"><i class="fa-solid fa-hand-holding-heart"></i></span></div>
-          <h3>MAMA IMARA Initiative</h3>
-          <p class="pillar-lead">For widows &amp; single mothers — grow, earn an income, develop your talents, and participate in decisions affecting your future.</p>
-          <ul>
-            <li>Establish a Widows &amp; Single Mothers Support Fund.</li>
-            <li>Income projects: poultry, vegetable farming, cereals &amp; grocery, salon, tailoring, catering &amp; food vending.</li>
-            <li>School support: uniform &amp; stationery drives, mentorship &amp; bursary linkages for their children.</li>
-            <li>Daycare initiative — so work and childcare can balance.</li>
-          </ul>
-        </article>
-
-      </div>
-      <div class="track-progress"><i></i></div>
-    </div>
-  </div>
-</section>
-
-<section class="gallery bg-white" id="gallery">
-  <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80');"></div>
-  <div class="container">
-    <div class="gallery-header-row">
-      <div>
-        <div class="section-label">On the Ground</div>
-        <h2 class="section-title" style="margin-bottom: 0;">Initiatives & Encounters.</h2>
-      </div>
-      <div style="display:flex; align-items:center; gap:24px; flex-wrap:wrap;">
-        <div class="scroll-indicator"><span>Swipe or tap arrows</span><i class="fa-solid fa-arrow-right"></i></div>
+    <div class="scroll-block">
+      <div class="manifesto-controls reveal">
+        <div class="swipe-hint"><span>Swipe or use the arrows</span><i class="fa-solid fa-arrow-right"></i></div>
         <div class="scroll-nav">
-          <button type="button" class="scroll-btn" data-dir="-1" aria-label="Previous photo"><i class="fa-solid fa-arrow-left"></i></button>
-          <button type="button" class="scroll-btn" data-dir="1" aria-label="Next photo"><i class="fa-solid fa-arrow-right"></i></button>
+          <button type="button" class="scroll-btn" data-dir="-1" aria-label="Previous pillar"><i class="fa-solid fa-arrow-left"></i></button>
+          <button type="button" class="scroll-btn" data-dir="1" aria-label="Next pillar"><i class="fa-solid fa-arrow-right"></i></button>
         </div>
       </div>
-    </div>
-
-    <div class="gallery-wrapper scroll-wrap">
-      <div class="tap-zones">
-        <div class="tap-zone left" data-dir="-1" role="button" aria-label="Previous photo"></div>
-        <div class="tap-zone right" data-dir="1" role="button" aria-label="Next photo"></div>
+      <div class="pillars-wrap scroll-wrap reveal">
+        <div class="tap-zones">
+          <div class="tap-zone left" data-dir="-1" role="button" aria-label="Previous pillar"></div>
+          <div class="tap-zone right" data-dir="1" role="button" aria-label="Next pillar"></div>
+        </div>
+        <div class="h-track">
+          <article class="pillar tall"><div class="pillar-num">01</div><div class="pillar-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div><h3>Financial Independence &amp; Chamas</h3><p class="pillar-lead">Enabling women to become financially independent with sustainable sources of income.</p><ul><li>Support the formation &amp; strengthening of women's self-help groups (chamas).</li><li>Advocate for accessible information on government funding opportunities.</li><li>Organise financial literacy &amp; entrepreneurship trainings.</li></ul></article>
+          <article class="pillar accent-top"><div class="pillar-num">02</div><div class="pillar-icon"><i class="fa-solid fa-store"></i></div><h3>Women-Owned Businesses</h3><p class="pillar-lead">They lack the exposure and resources needed to expand. We change that.</p><ul><li>Organise women entrepreneurs' exhibitions &amp; business fairs.</li><li>Create platforms where women can market their products and showcase.</li><li>Advocate for dedicated market space in the ward.</li></ul></article>
+          <article class="pillar"><div class="pillar-num">03</div><div class="pillar-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Vocational Skills &amp; Training</h3><p class="pillar-lead">Equipping women with practical, income-ready skills at community level.</p><ul><li>Tailoring &amp; fashion design, hairdressing &amp; beauty therapy.</li><li>Baking &amp; catering, agribusiness &amp; food production.</li><li>Digital skills &amp; online business.</li><li>Partnerships with TVETs, NGOs &amp; development organisations.</li></ul></article>
+          <article class="pillar tall accent-top"><div class="pillar-num">04</div><div class="pillar-icon"><i class="fa-solid fa-seedling"></i></div><h3>Young Women &amp; Girls</h3><p class="pillar-lead">The future of our community depends on the opportunities we create for our young women.</p><ul><li>Mentorship programmes through churches, schools &amp; community centres.</li><li>Career guidance &amp; entrepreneurship forums.</li><li>Advocating for menstrual health education &amp; access to sanitary products.</li></ul></article>
+          <article class="pillar"><div class="pillar-num">05</div><div class="pillar-icon"><i class="fa-solid fa-heart-pulse"></i></div><h3>Health &amp; Social Welfare</h3><p class="pillar-lead">Health awareness that reaches every home, not just the clinic.</p><ul><li>Community-based health awareness programmes.</li><li>Maternal health education &amp; mental health awareness.</li><li>Partnerships that improve access to preventive healthcare services.</li></ul></article>
+        </div>
+        <div class="track-progress"><i></i></div>
       </div>
-
-      <div class="h-track">
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Community Health Drive" loading="lazy"><div class="gallery-overlay"><div class="tag">Initiative</div><h3>Community Health Drive</h3><p>On-the-ground health outreach bringing essential services directly to Ruai residents.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.46_PM_sas4j5.jpg" alt="Youth Engagement" loading="lazy"><div class="gallery-overlay"><div class="tag">Encounter</div><h3>Youth Engagement</h3><p>Listening to the next generation of Ruai leaders and understanding their vision.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.47_PM_hzmu1d.jpg" alt="Ward Consultations" loading="lazy"><div class="gallery-overlay"><div class="tag">Encounter</div><h3>Ward Consultations</h3><p>Door-to-door conversations to understand the real, daily needs of our people.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027174/WhatsApp_Image_2026-11-24_at_6.39.47_PM_1_rd2lcd.jpg" alt="Field Assessments" loading="lazy"><div class="gallery-overlay"><div class="tag">Initiative</div><h3>Field Assessments</h3><p>Walking the estates to map infrastructure gaps firsthand before making promises.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027173/WhatsApp_Image_2026-11-24_at_6.39.49_PM_yleuhb.jpg" alt="Community Gatherings" loading="lazy"><div class="gallery-overlay"><div class="tag">Encounter</div><h3>Community Gatherings</h3><p>Building trust through consistent, transparent presence in the community.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027172/WhatsApp_Image_2026-11-24_at_6.39.50_PM_ykpfna.jpg" alt="Public Engagement" loading="lazy"><div class="gallery-overlay"><div class="tag">Initiative</div><h3>Public Engagement</h3><p>Open forums where every voice is heard, recorded, and acted upon.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_1_zaubtr.jpg" alt="Team on the Ground" loading="lazy"><div class="gallery-overlay"><div class="tag">Initiative</div><h3>Team on the Ground</h3><p>Coordinating volunteers and local leaders for maximum community impact.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.52_PM_qgxsam.jpg" alt="Grassroots Work" loading="lazy"><div class="gallery-overlay"><div class="tag">Encounter</div><h3>Grassroots Work</h3><p>Serving where it matters most — at the community level, face to face.</p></div></div>
-        <div class="gallery-card"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Ruai Community" loading="lazy"><div class="gallery-overlay"><div class="tag">Encounter</div><h3>Ruai Community</h3><p>The people behind the mission — our ward, our family, our future.</p></div></div>
-      </div>
-      <div class="track-progress"><i></i></div>
     </div>
   </div>
 </section>
 
-<section class="values bg-purple" id="values">
-  <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80');"></div>
+<!-- MAMA IMARA FLAGSHIP -->
+<section class="flagship" id="mama-imara">
   <div class="container">
-    <div class="section-label">Core Values</div>
-    <h2 class="section-title">Non-negotiable standards.</h2>
-    <div class="values-grid">
-      <div class="value-card"><i class="fa-solid fa-compass"></i><h3>Integrity</h3><p>Decisions made in daylight. No backroom deals.</p></div>
-      <div class="value-card"><i class="fa-solid fa-file-shield"></i><h3>Accountability</h3><p>Every shilling accounted for. Every promise tracked.</p></div>
-      <div class="value-card"><i class="fa-solid fa-scale-balanced"></i><h3>Equality</h3><p>One ward. One standard. No favourites.</p></div>
+    <div class="flagship-grid">
+      <div class="reveal">
+        <div class="flagship-label"><i class="fa-solid fa-star"></i> Flagship Programme</div>
+        <h2 class="flagship-title">MAMA<span>IMARA</span></h2>
+        <p class="flagship-lead">A dedicated initiative for widows and single mothers — because the women holding families together deserve a programme that holds them back. Grow, earn an income, develop your talents, and participate in decisions affecting your future.</p>
+        <ul class="flagship-list">
+          <li>Establish a Widows &amp; Single Mothers Support Fund.</li>
+          <li>Poultry &amp; vegetable farming projects.</li>
+          <li>Cereals, grocery, salon &amp; tailoring businesses.</li>
+          <li>Catering &amp; food vending enterprises.</li>
+          <li>School uniform &amp; stationery drives for their children.</li>
+          <li>Mentorship &amp; bursary linkages.</li>
+          <li>Daycare initiative — so work and childcare can balance.</li>
+          <li>Guaranteed representation in ward committees.</li>
+        </ul>
+        <a href="#contact" class="flagship-cta">Join the initiative <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="flagship-visual reveal reveal-delay-1">
+        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.52_PM_qgxsam.jpg" alt="Grassroots community work in Ruai Ward" width="600" height="750" loading="lazy">
+        <div class="flagship-visual-label">Community First</div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="contact bg-white" id="contact">
-  <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80');"></div>
+<!-- MANIFESTO TRACK 2: THE FULL WARD AGENDA -->
+<section class="bg-purple" id="agenda">
   <div class="container">
-    <div class="contact-container">
-      <div class="section-label" style="justify-content: center;">Get in Touch</div>
-      <h2 class="section-title" style="margin: 0 auto 16px auto;">Ruai deserves a representative who answers the phone.</h2>
-      <p class="text-muted" style="margin-bottom: 48px; font-size: 1.1rem;">Reach out directly. Visit a baraza. Bring your concerns — the campaign is built on listening first.</p>
-      <div class="contact-details">
-        <div class="contact-row"><i class="fa-solid fa-phone"></i><span>0747 102 847</span></div>
-        <div class="contact-row"><i class="fa-solid fa-location-dot"></i><span>Ruai Ward, Nairobi County</span></div>
+    <div class="section-label reveal">The Manifesto · Track Two</div>
+    <h2 class="section-title reveal">The Full Ward<br>Agenda.</h2>
+    <p class="section-lead manifesto-intro reveal reveal-delay-1">Women's empowerment is the heart of this campaign — but a ward is more than one issue. These are the commitments that <strong>cover everyone in Ruai</strong>: the young people building their future, the safety of our homes and streets, and the earliest years of our children.</p>
+
+    <div class="scroll-block">
+      <div class="manifesto-controls reveal">
+        <div class="swipe-hint"><span>Swipe or use the arrows</span><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="scroll-nav">
+          <button type="button" class="scroll-btn" data-dir="-1" aria-label="Previous agenda pillar"><i class="fa-solid fa-arrow-left"></i></button>
+          <button type="button" class="scroll-btn" data-dir="1" aria-label="Next agenda pillar"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
       </div>
-      <div class="btn-group" style="justify-content: center;">
-        <a href="tel:0747102847" class="btn btn-solid"><i class="fa-solid fa-phone"></i> Call Now</a>
-        <a href="#manifesto" class="btn btn-outline-dark"><i class="fa-solid fa-arrow-up"></i> Back to Top</a>
+      <div class="pillars-wrap scroll-wrap reveal">
+        <div class="tap-zones">
+          <div class="tap-zone left" data-dir="-1" role="button" aria-label="Previous agenda pillar"></div>
+          <div class="tap-zone right" data-dir="1" role="button" aria-label="Next agenda pillar"></div>
+        </div>
+        <div class="h-track">
+          <article class="pillar agenda tall"><span class="kicker">Youth</span><div class="pillar-icon"><i class="fa-solid fa-bolt"></i></div><h3>Youth Empowerment</h3><p class="pillar-lead">A young candidate who has lived the hustle — from online driving to farming — building a platform that covers all of youth.</p><ul><li>Digital, gig-economy &amp; online business skills for young people.</li><li>Sports &amp; recreation programmes as a tool against idleness and substance abuse.</li><li>Mentorship &amp; career guidance linking youth to opportunities and funding (NYD, UGC).</li><li>Mental health &amp; peer support for young men and women.</li><li>Connecting the young women &amp; girls work to a wider youth agenda.</li></ul></article>
+          <article class="pillar agenda"><span class="kicker">Security</span><div class="pillar-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Security &amp; Safety</h3><p class="pillar-lead">Ruai sits on the city's fast-growing eastern edge — and that geography demands real, visible safety work.</p><ul><li>Street lighting across estates and along key roads as a first line of crime prevention.</li><li>Strengthening community policing &amp; nyumba kumi-style structures.</li><li>Safer public spaces: markets, bus stops and footpaths.</li><li>Supporting local security initiatives &amp; collaboration with the National Police Service.</li><li>A responsive ward platform to report and track security concerns.</li></ul></article>
+          <article class="pillar agenda tall"><span class="kicker">Early Years</span><div class="pillar-icon"><i class="fa-solid fa-children"></i></div><h3>ECD &amp; Daycare</h3><p class="pillar-lead">When a parent can't safely leave their child, they can't work. Early care is economic care.</p><ul><li>Support for ECD &amp; daycare centres in public schools across the ward.</li><li>Daycare facilities so parents — especially mothers — can balance work and childcare.</li><li>Quality early learning &amp; school-readiness for every child.</li><li>Nutrition support within ECD programmes.</li><li>Linking ECD investment to the MAMA IMARA childcare commitment.</li></ul></article>
+        </div>
+        <div class="track-progress"><i></i></div>
       </div>
-      <div class="social-links">
-        <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="#" class="social-btn" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-        <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" class="social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="bg-pale" id="gallery">
+  <div class="container">
+    <div class="section-label reveal">On the Ground</div>
+    <h2 class="section-title reveal">Initiatives &amp;<br>Encounters.</h2>
+    <p class="section-lead reveal reveal-delay-1">Real moments from the ward. No staged photos, no borrowed imagery — just the work.</p>
+    <div class="gallery-grid reveal">
+      <div class="g-item g-large"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_sjejhe.jpg" alt="Community Health Drive in Ruai Ward" width="800" height="600" loading="lazy"><div class="g-caption"><div class="tag">Initiative</div><h4>Community Health Drive</h4><p>On-the-ground health outreach bringing essential services directly to Ruai residents.</p></div></div>
+      <div class="g-item g-small"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.46_PM_sas4j5.jpg" alt="Youth Engagement session" width="400" height="300" loading="lazy"><div class="g-caption"><div class="tag">Encounter</div><h4>Youth Engagement</h4><p>Listening to the next generation of Ruai leaders.</p></div></div>
+      <div class="g-item g-small"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027175/WhatsApp_Image_2026-11-24_at_6.39.47_PM_hzmu1d.jpg" alt="Ward Consultations" width="400" height="300" loading="lazy"><div class="g-caption"><div class="tag">Encounter</div><h4>Ward Consultations</h4><p>Door-to-door conversations to understand real needs.</p></div></div>
+      <div class="g-item g-medium"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027174/WhatsApp_Image_2026-11-24_at_6.39.47_PM_1_rd2lcd.jpg" alt="Field Assessments across estates" width="600" height="400" loading="lazy"><div class="g-caption"><div class="tag">Initiative</div><h4>Field Assessments</h4><p>Walking the estates to map infrastructure gaps firsthand before making promises.</p></div></div>
+      <div class="g-item g-tall"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027173/WhatsApp_Image_2026-11-24_at_6.39.49_PM_yleuhb.jpg" alt="Community Gatherings" width="400" height="600" loading="lazy"><div class="g-caption"><div class="tag">Encounter</div><h4>Community Gatherings</h4><p>Building trust through consistent, transparent presence.</p></div></div>
+      <div class="g-item g-small"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027172/WhatsApp_Image_2026-11-24_at_6.39.50_PM_ykpfna.jpg" alt="Public Engagement forum" width="400" height="300" loading="lazy"><div class="g-caption"><div class="tag">Initiative</div><h4>Public Engagement</h4><p>Open forums where every voice is heard and recorded.</p></div></div>
+      <div class="g-item g-small"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_1_zaubtr.jpg" alt="Team coordinating on the ground" width="400" height="300" loading="lazy"><div class="g-caption"><div class="tag">Initiative</div><h4>Team on the Ground</h4><p>Coordinating volunteers and local leaders for maximum impact.</p></div></div>
+      <div class="g-item g-wide"><img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.52_PM_qgxsam.jpg" alt="Grassroots work in Ruai" width="800" height="300" loading="lazy"><div class="g-caption"><div class="tag">Encounter</div><h4>Grassroots Work</h4><p>Serving where it matters most — at the community level, face to face.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="bg-purple" id="values">
+  <div class="container">
+    <div class="section-label reveal">Core Values</div>
+    <h2 class="section-title reveal">Non-negotiable<br>standards.</h2>
+    <p class="section-lead reveal reveal-delay-1">Three principles that guide every decision, every commitment, every day in office.</p>
+    <div class="values-list reveal">
+      <div class="value-row"><div class="value-num">01</div><h3 class="value-name">Integrity</h3><p class="value-desc">Decisions made in daylight. No backroom deals. Every commitment spoken in public is the same one kept in private.</p></div>
+      <div class="value-row"><div class="value-num">02</div><h3 class="value-name">Accountability</h3><p class="value-desc">Every shilling accounted for. Every promise tracked. Monthly public barazas and quarterly plain-language ward performance reports.</p></div>
+      <div class="value-row"><div class="value-num">03</div><h3 class="value-name">Equality</h3><p class="value-desc">One ward. One standard. No favourites. Representation that reaches every estate, every household, every voice.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="bg-white" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="contact-title">Ruai deserves a representative<br><span>who answers the phone.</span></h2>
+        <p class="contact-lead">Reach out directly. Visit a baraza. Bring your concerns — the campaign is built on listening first.</p>
+        <div class="contact-methods">
+          <a href="tel:0747102847" class="contact-method"><i class="fa-solid fa-phone"></i><div><div class="cm-label">Call Directly</div><div class="cm-value">0747 102 847</div></div></a>
+          <a href="https://wa.me/254747102847" class="contact-method" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><div><div class="cm-label">WhatsApp</div><div class="cm-value">Send a message</div></div></a>
+          <div class="contact-method"><i class="fa-solid fa-location-dot"></i><div><div class="cm-label">Location</div><div class="cm-value">Ruai Ward, Nairobi County</div></div></div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="contact-visual reveal reveal-delay-1">
+        <img src="https://res.cloudinary.com/dzyxm0rhg/image/upload/f_auto,q_auto:good/v1796027171/WhatsApp_Image_2026-11-24_at_6.39.53_PM_1_zaubtr.jpg" alt="Campaign team coordinating community work" width="600" height="750" loading="lazy">
+        <div class="contact-visual-text"><div class="cv-label">The Campaign</div><h3>Built on listening first.</h3><p>Every policy starts with a conversation. Every commitment starts with a handshake.</p></div>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="footer-brand">Njoroge for Ruai</div>
-  <div class="footer-copy">&copy; 2026 Campaign Office. All rights reserved.</div>
+  <div class="footer-grid">
+    <div><div class="footer-brand">Njoroge<span>.</span></div><p class="footer-about">Stephen Njoroge, MCA Candidate 2027 for Ruai Ward, Nairobi County. Paramedic, farmer, and community leader rooted in the ward he seeks to serve.</p></div>
+    <div class="footer-col"><h5>Navigate</h5><a href="#about">About</a><a href="#manifesto">Women's Agenda</a><a href="#agenda">Full Agenda</a><a href="#gallery">Community</a><a href="#values">Values</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><h5>Connect</h5><a href="tel:0747102847">0747 102 847</a><a href="https://wa.me/254747102847" target="_blank" rel="noopener">WhatsApp</a><a href="#">Ruai Ward, Nairobi</a></div>
+  </div>
+  <div class="footer-bottom"><div>&copy; 2026 Stephen Njoroge Campaign. All rights reserved.</div><div>Built for Ruai.</div></div>
 </footer>
 
 <script>
-  let ticking = false;
-  window.addEventListener('scroll', () => {
-    if (!ticking) {
-      window.requestAnimationFrame(() => {
-        document.querySelectorAll('.section-bg').forEach(bg => {
-          const rect = bg.parentElement.getBoundingClientRect();
-          if (rect.top < window.innerHeight && rect.bottom > 0) {
-            bg.style.transform = `translateY(${rect.top * 0.15}px)`;
-          }
-        });
-        ticking = false;
-      });
-      ticking = true;
-    }
-  });
+const nav = document.getElementById('nav');
+const onNavScroll = () => nav.classList.toggle('scrolled', window.scrollY > 60);
+window.addEventListener('scroll', onNavScroll, { passive: true }); onNavScroll();
 
-  document.querySelectorAll('.scroll-wrap').forEach(wrap => {
-    const track = wrap.querySelector('.h-track');
-    const bar = wrap.querySelector('.track-progress i');
-    if (!track) return;
+const menuToggle = document.getElementById('menuToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+menuToggle.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  menuToggle.classList.toggle('active');
+  menuToggle.setAttribute('aria-expanded', open);
+  mobileMenu.setAttribute('aria-hidden', !open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+mobileMenu.querySelectorAll('[data-close]').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.remove('open'); menuToggle.classList.remove('active');
+  menuToggle.setAttribute('aria-expanded', 'false'); mobileMenu.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}));
 
-    const update = () => {
-      const max = track.scrollWidth - track.clientWidth;
-      if (bar) bar.style.width = max > 0 ? Math.max(8, (track.scrollLeft / max) * 100) + '%' : '100%';
-    };
-    track.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    update();
+const scrollProgress = document.getElementById('scrollProgress');
+const updateProgress = () => { const h = document.documentElement.scrollHeight - window.innerHeight; scrollProgress.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%'; };
+window.addEventListener('scroll', updateProgress, { passive: true }); updateProgress();
 
-    const go = (dir) => {
-      const card = track.querySelector('.gallery-card, .pillar-card');
-      const step = card ? card.offsetWidth + 22 : track.clientWidth * 0.8;
-      track.scrollBy({ left: step * dir, behavior: 'smooth' });
-    };
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-    wrap.querySelectorAll('.scroll-btn').forEach(btn => {
-      btn.addEventListener('click', () => go(Number(btn.dataset.dir)));
-    });
+/* ===== HORIZONTAL SCROLL — scoped per .scroll-block so two tracks work independently ===== */
+document.querySelectorAll('.scroll-block').forEach(block => {
+  const track = block.querySelector('.h-track');
+  const bar = block.querySelector('.track-progress i');
+  if (!track) return;
 
-    wrap.querySelectorAll('.tap-zone').forEach(zone => {
-      zone.addEventListener('click', () => go(Number(zone.dataset.dir)));
-    });
+  const update = () => {
+    const max = track.scrollWidth - track.clientWidth;
+    if (bar) bar.style.width = max > 0 ? Math.max(10, (track.scrollLeft / max) * 100) + '%' : '100%';
+  };
+  track.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update); update();
 
-    track.addEventListener('wheel', e => {
-      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
-      const max = track.scrollWidth - track.clientWidth;
-      if ((e.deltaY < 0 && track.scrollLeft <= 0) || (e.deltaY > 0 && track.scrollLeft >= max - 1)) return;
-      e.preventDefault();
-      track.scrollLeft += e.deltaY;
-    }, { passive: false });
+  const go = dir => {
+    const card = track.querySelector('.pillar, .g-item');
+    const step = card ? card.offsetWidth + 24 : track.clientWidth * 0.75;
+    track.scrollBy({ left: step * dir, behavior: 'smooth' });
+  };
 
-    let down = false, startX = 0, startL = 0;
-    track.addEventListener('pointerdown', e => {
-      if (e.pointerType !== 'mouse') return;
-      down = true; startX = e.clientX; startL = track.scrollLeft;
-      track.classList.add('dragging');
-    });
-    window.addEventListener('pointermove', e => { if (down) track.scrollLeft = startL - (e.clientX - startX); });
-    window.addEventListener('pointerup', () => { down = false; track.classList.remove('dragging'); });
-  });
+  block.querySelectorAll('.scroll-btn').forEach(btn => btn.addEventListener('click', () => go(Number(btn.dataset.dir))));
+  block.querySelectorAll('.tap-zone').forEach(z => z.addEventListener('click', () => go(Number(z.dataset.dir))));
+
+  track.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+    const max = track.scrollWidth - track.clientWidth;
+    if ((e.deltaY < 0 && track.scrollLeft <= 0) || (e.deltaY > 0 && track.scrollLeft >= max - 1)) return;
+    e.preventDefault(); track.scrollLeft += e.deltaY;
+  }, { passive: false });
+
+  let down = false, startX = 0, startL = 0;
+  track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; startX = e.clientX; startL = track.scrollLeft; track.classList.add('dragging'); });
+  window.addEventListener('pointermove', e => { if (down) track.scrollLeft = startL - (e.clientX - startX); });
+  window.addEventListener('pointerup', () => { down = false; track.classList.remove('dragging'); });
+
+  track.setAttribute('tabindex', '0');
+  track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href');
+  if (id.length > 1 && document.querySelector(id)) {
+    e.preventDefault();
+    window.scrollTo({ top: document.querySelector(id).getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+  }
+}));
 </script>
-
 </body>
 </html>
